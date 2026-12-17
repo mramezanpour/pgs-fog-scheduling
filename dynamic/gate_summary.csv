@@ -1,0 +1,7 @@
+case,n,delayed,busy_only,gate_only,both,busy_slots,after_gate_slots,wait_mae_after_gate,fifo_mae_after_gate
+S1-default,60000,0,0,0,0,0,0,,
+S2-high-load,135000,0,0,0,0,0,0,,
+S3-bursty,99616,0,0,0,0,0,0,,
+S4-long-prompt,30000,122,122,0,0,123,0,,
+S5,22572,2310,1617,636,57,2254,1683,1.767641251908603,0.84992784992785
+Stress,15000,11345,0,11338,7,8,172873,12.414030860951772,2.0334067871308945
