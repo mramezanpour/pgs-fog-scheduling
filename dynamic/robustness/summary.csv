@@ -1,0 +1,7 @@
+scenario,requests,rank_change,assignment_change,type_change,order_only,fixed_order,pressure_possible,certified,certified_flips,certified_pressure,slots_first,slots_full
+S1-default,4000,3272,2363,1493,2302,1707,0,2,0,0,2,0
+S2-high-load,9000,8216,5215,2316,5178,4034,0,0,0,0,0,0
+S3-bursty,6856,6058,3887,2074,3781,3090,0,3,0,0,3,0
+S4-long-prompt,2000,610,756,429,653,281,0,123,0,0,67,0
+S5,1570,621,590,295,466,420,900,64,0,52,44,0
+All,23426,18777,12811,6607,12380,9532,900,192,0,52,116,0
