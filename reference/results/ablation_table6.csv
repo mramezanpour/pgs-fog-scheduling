@@ -1,0 +1,9 @@
+variant,Short prompt (70),Medium prompt (500),Long prompt (1500),Memory-constrained (S5)
+PGS (full),1.51,2.44,2.77,6.06
+w/o C1: batch-coupled prefill & interference,1.57 (+4.1%),8.89 (+264.5%),28.14 (+915.7%),6.91 (+13.9%)
+w/o carry-over backlog (part of C1),1.51 (+0.0%†),2.45 (+0.3%),3.16 (+14.2%),6.55 (+8.0%)
+w/o C2: virtual state rollout,1.82 (+21.0%),6.87 (+181.5%),7.61 (+174.6%),9.58 (+58.0%)
+w/o C2: footprint ordering,1.51 (-0.2%),2.44 (+0.1%†),2.92 (+5.3%),6.13 (+1.1%)
+w/o C1 and C2,1.75 (+16.0%),10.48 (+329.7%),33.14 (+1096.0%),10.20 (+68.3%)
+w/o KV-growth externality,1.51 (+0.0%),2.44 (-0.0%†),2.77 (-0.1%†),6.05 (-0.2%†)
+w/o memory-commitment wait,1.51 (+0.0%†),2.44 (+0.0%†),2.77 (+0.0%†),6.06 (+0.0%†)

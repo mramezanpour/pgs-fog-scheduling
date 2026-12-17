@@ -1,0 +1,40 @@
+short outputs 0
+                                                      mean     median
+model                     phase         clients                      
+llama3.2:1b-instruct-fp16 concurrent    2        97.175509  97.249326
+                                        4        95.894096  95.986435
+                          legacy_prompt 1        96.319107  96.436084
+                          single        1        95.865969  96.081481
+qwen2.5:3b                concurrent    2        89.854710  89.615345
+                                        4        89.510348  90.001382
+                          legacy_prompt 1        90.533132  91.384837
+                          single        1        89.256263  90.126052
+model                      clients
+llama3.2:1b-instruct-fp16  1          86.853766
+                           2          91.476136
+                           4          90.812572
+qwen2.5:3b                 1          75.977757
+                           2          80.092179
+                           4          80.039451
+Name: aggregate_tok_s, dtype: float64
+slope,intercept [1.39849142e-04 1.02654948e+01] nominal slope 9.752380952380953e-05
+mean measured nominal residual 10.43422275390625 11.368852952380951 2.9653698015252976
+range 101 2469
+nominal bias MAE RMSE MAPE% 0.9346301984747025 0.9346301984747025 0.9433188350324584 8.977967584830425
+offset_cv bias MAE RMSE MAPE% -8.881784197001253e-17 0.09856964625496012 0.13531475690744366 0.9417188216416986
+linear_cv bias MAE RMSE MAPE% 0.0260895935572786 0.11100027310762028 0.14296168390472033 1.059818104093453
+       input_tokens  ms_per_decode_token    nominal  residual  offset_cv  linear_cv
+words                                                                              
+32            101.0            10.284834  11.268794  2.916040  10.350607  10.297530
+400           469.0            10.323875  11.304682  2.919193  10.385444  10.353693
+1400         1469.0            10.539042  11.402206  3.036836  10.443754  10.459019
+2400         2469.0            10.589141  11.499730  2.989411  10.557086  10.731007
+legacy Llama offset, MAE, RMSE 3.9 0.8848885714285718 0.8963422903190938
+legacy Llama offset, MAE, RMSE 2.9653698015252976 0.1139158254092262 0.15124796537731186
+clock and temperature at group endpoints
+llama3.2:1b-instruct-fp16 temperature.gpu 64 87
+llama3.2:1b-instruct-fp16 clocks.sm 1297 1965
+llama3.2:1b-instruct-fp16 clocks.mem 7001 7001
+qwen2.5:3b temperature.gpu 81 88
+qwen2.5:3b clocks.sm 1290 1927
+qwen2.5:3b clocks.mem 7001 7001

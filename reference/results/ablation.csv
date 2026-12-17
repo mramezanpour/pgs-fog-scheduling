@@ -1,0 +1,33 @@
+workload,variant,mean_latency_s,change_vs_full_%,wilcoxon_p,significant_5%,unfinished_requests
+Short prompt (70),PGS (full),1.5076191586039085,0.0,,,0.0
+Short prompt (70),w/o C1: batch-coupled prefill & interference,1.5696549374789996,4.1148176262589935,0.001953125,True,0.0
+Short prompt (70),w/o carry-over backlog (part of C1),1.5076696794270834,0.0033510335078057087,0.845703125,False,0.0
+Short prompt (70),w/o C2: virtual state rollout,1.824423053726439,21.013522766313113,0.001953125,True,0.0
+Short prompt (70),w/o C2: footprint ordering,1.5052901189633077,-0.15448461418847806,0.001953125,True,0.0
+Short prompt (70),w/o C1 and C2,1.749164097141127,16.021615084866326,0.001953125,True,0.0
+Short prompt (70),w/o KV-growth externality,1.5082425100810748,0.041346746863016724,0.00390625,True,0.0
+Short prompt (70),w/o memory-commitment wait,1.5076191586039085,0.0,1.0,False,0.0
+Medium prompt (500),PGS (full),2.439634634414984,0.0,,,0.0
+Medium prompt (500),w/o C1: batch-coupled prefill & interference,8.891953854508646,264.47891537008394,0.001953125,True,0.0
+Medium prompt (500),w/o carry-over backlog (part of C1),2.4464782957570965,0.28051992890950445,0.001953125,True,0.0
+Medium prompt (500),w/o C2: virtual state rollout,6.866815768662901,181.46902293463873,0.001953125,True,0.0
+Medium prompt (500),w/o C2: footprint ordering,2.441479700996805,0.07562880751868244,0.10546875,False,0.0
+Medium prompt (500),w/o C1 and C2,10.484102243370492,329.7406708150191,0.001953125,True,0.0
+Medium prompt (500),w/o KV-growth externality,2.438693163585066,-0.03859064864208908,0.193359375,False,0.0
+Medium prompt (500),w/o memory-commitment wait,2.439634634414984,0.0,1.0,False,0.0
+Long prompt (1500),PGS (full),2.7706682187006435,0.0,,,0.0
+Long prompt (1500),w/o C1: batch-coupled prefill & interference,28.141037411352322,915.6769122125198,0.001953125,True,0.0
+Long prompt (1500),w/o carry-over backlog (part of C1),3.163508297788152,14.17853196698298,0.001953125,True,0.0
+Long prompt (1500),w/o C2: virtual state rollout,7.607602495428571,174.57645213818844,0.001953125,True,0.0
+Long prompt (1500),w/o C2: footprint ordering,2.9181071735336372,5.321422241676341,0.001953125,True,0.0
+Long prompt (1500),w/o C1 and C2,33.13767100981063,1096.0172923682346,0.001953125,True,0.0
+Long prompt (1500),w/o KV-growth externality,2.767860220576007,-0.10134732501293008,0.16015625,False,0.0
+Long prompt (1500),w/o memory-commitment wait,2.7706682187006435,0.0,1.0,False,0.0
+Memory-constrained (S5),PGS (full),6.060981089179576,0.0,,,0.0
+Memory-constrained (S5),w/o C1: batch-coupled prefill & interference,6.905744140026435,13.937727876349602,0.001953125,True,0.0
+Memory-constrained (S5),w/o carry-over backlog (part of C1),6.546835631556381,8.016103914994586,0.001953125,True,0.0
+Memory-constrained (S5),w/o C2: virtual state rollout,9.57590929056525,57.99272674948174,0.001953125,True,0.0
+Memory-constrained (S5),w/o C2: footprint ordering,6.127244097172412,1.0932719805236248,0.00390625,True,0.0
+Memory-constrained (S5),w/o C1 and C2,10.200806155857734,68.30288703703135,0.001953125,True,0.0
+Memory-constrained (S5),w/o KV-growth externality,6.045887440517075,-0.24902979303873637,0.16015625,False,0.0
+Memory-constrained (S5),w/o memory-commitment wait,6.06174673522291,0.012632378027075687,0.556640625,False,0.0
